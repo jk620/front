@@ -43,5 +43,43 @@
         <a href="/resume/secondResume.html">Посмотреть резюме</a>
       </li>
     </ol>
+
+    <hr />
+
+    <section>
+      <h2>Оставьте свою заявку</h2>
+      <h3>Форма</h3>
+      <form>
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" placeholder="Ваше имя" />
+
+        <br />
+        <label for="position">Должность</label>
+        <input
+          type="text"
+          id="position"
+          name="position"
+          placeholder="Ваша Должность"
+        />
+
+        <!-- input одна строка, а textarea - это текст -->
+        <br />
+        <label for="email">Почта</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@email.com"
+        />
+
+        <br />
+        <label for="message">Сообщение</label>
+        <textarea name="message" id="message"></textarea>
+
+        <br />
+
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
   </body>
 </html>

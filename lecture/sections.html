@@ -6,7 +6,15 @@
     <title>Секции</title>
   </head>
   <!-- <body bgcolor="skyblue" text="white"> -->
-  <body style="background-color: bisque; color: rgba(0, 0, 255, 0.527)">
+  <body
+    style="
+      background-color: rgba(69, 234, 57, 0.801);
+      color: rgba(35, 126, 216, 0.877);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      margin: 0px;
+    "
+  >
     <header>
       <a href="/index.html">Главная</a>
       <a href="mailto:smart.castle.school@gmail.com">Написать нам</a>
@@ -18,11 +26,48 @@
       <section>
         <h2>О нас</h2>
         <p>
+          <!-- p означает параграф, то есть текстовый блок -->
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum,
           dolores!
         </p>
+        <h3 id="table">Таблица</h3>
+        <h3>Таблица</h3>
+        <h3>Таблица</h3>
+        <!-- table означает таблицу -->
+        <!-- ctrl + / -->
+        <table border="1">
+          <tr>
+            <th>Города</th>
+            <th>Область</th>
+            <th>Население (млн ч.)</th>
+          </tr>
+          <tr>
+            <td>Алматы</td>
+            <td>ГРЗ</td>
+            <td>2500</td>
+          </tr>
+          <tr>
+            <td>Актау</td>
+            <td>Мангыстау</td>
+            <td>200</td>
+          </tr>
+          <tr>
+            <td>Туркестан</td>
+            <td>ЮКО</td>
+            <td>2000</td>
+          </tr>
+        </table>
       </section>
-      <section>
+
+      <section
+        style="
+          background-color: white;
+          padding: 10px;
+          margin: 10px;
+          border-radius: 10px;
+          border: 3px solid rgb(17, 212, 234);
+        "
+      >
         <h2>Контакты</h2>
         <a href="http://wa.me/77771234567">
           <img
@@ -33,9 +78,30 @@
         </a>
         <br />
         <a href="http://wa.me/77771234567">
-          <img src="/images/whatsapp.jpg" height="20" />
+          <img src="images/whatsapp.jpg" style="height: 15px; width: 15px" />
           Напишите в WhatsApp
         </a>
+      </section>
+
+      <section>
+        <h2>Форма</h2>
+        <form>
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" placeholder="Ваше имя" />
+          <br />
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+          />
+          <br />
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message"></textarea>
+          <br />
+          <button type="submit">Отправить</button>
+        </form>
       </section>
     </main>
     <footer>
