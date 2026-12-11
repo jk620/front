@@ -4,19 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Резюме</title>
+
+    <link rel="stylesheet" href="/resume/css/style.css" />
   </head>
-  <body
-    style="
-      background-color: rgb(234, 224, 210);
-      font-family:
-        &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif, sans-serif;
-      font-size: 14px;
-    "
-  >
+  <body>
     <main>
       <h1>Резюме</h1>
       <h2>Иванов Иван Иванович</h2>
-      <img src="/images/3048122.png" height="150" />
+      <img src="/images/3048122.png" />
       <h3>Личная информация</h3>
       <p><strong>Дата рождения </strong>01.01.2001 год</p>
       <p><strong>Гражданство</strong> Казахстан</p>
@@ -26,26 +21,19 @@
         университет
       </p>
     </main>
-    <section
-      style="
-        background-color: rgb(220, 177, 155);
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid black;
-      "
-    >
+    <section>
       <p>
         <strong>Номер телефона</strong>
         <a href="tel:+77771234567">+7 777-123-45-67</a>
         <br />
         <a href="http://wa.me/77771234567">
-          <img src="/images/WhatsApp.svg.webp" height="20" /> Написать в
+          <img src="/images/WhatsApp.svg.webp" id="whatsapp-logo" /> Написать в
           WhatsApp
         </a>
         <br />
         <a href="http://t.me/ivan">
-          <img src="/images/Telegram_logo.svg.webp" height="16" /> Написать в
-          Telegram
+          <img src="/images/Telegram_logo.svg.webp" id="telegram-logo" />
+          Написать в Telegram
         </a>
       </p>
       <p>
@@ -107,14 +95,7 @@
 
     <hr />
 
-    <section
-      style="
-        background-color: rgb(220, 177, 155);
-        margin: 10px;
-        border-radius: 10px;
-        border: 1px solid black;
-      "
-    >
+    <section id="about">
       <h3>О себе</h3>
       <p>
         Имею высшее образование в области менеджмента и более 5 лет опыта работы
@@ -128,7 +109,7 @@
         квалификации и достижению высоких результатов в работе.
       </p>
     </section>
-    <footer style="padding: 20px; margin: 0px">
+    <footer>
       <a href="/resume/index.html">Вернуться к списку кандидатов</a>
     </footer>
   </body>
