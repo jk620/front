@@ -11,17 +11,20 @@ a {
 body {
   background-color: rgba(69, 234, 57, 0.801);
   color: rgba(35, 126, 216, 0.877);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
   font-size: 14px;
   margin: 0px;
 }
 
-section {
+header,
+footer,
+section,
+.section {
   background-color: white;
   padding: 10px;
   margin: 10px;
   border-radius: 10px;
-  border: 3px solid rgb(17, 212, 234);
+  border: 1px solid rgb(17, 212, 234);
 }
 
 #about {
@@ -43,6 +46,47 @@ section {
   color: blue;
 }
 
-.link-front {
-  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+.link-font {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#links-section {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+#links-section a {
+  color: limegreen;
+}
+
+/* при наведении меняется стиль */
+#links-section a:hover {
+  color: lime;
+}
+
+button {
+  background-color: rgb(63, 129, 221);
+  color: white;
+  border: 1px solid rgb(17, 212, 234);
+  border-radius: 5px;
+  margin-top: 10px;
+  /* margin-bottom: 5px;
+  margin-left: 7px;
+  margin-right: 6px;
+  margin: 10px 50px 80px 60 px;  */
+  padding: 5px 10px;
+  opacity: 0.5;
+}
+
+/* кнопка при наведении */
+button:hover {
+  background-color: rgb(8, 8, 96);
+  cursor: pointer;
+}
+
+/* кнопка при нажатии */
+button:active {
+  background-color: rgb(4, 4, 45);
+  cursor: pointer;
 }
