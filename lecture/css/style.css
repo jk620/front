@@ -58,6 +58,8 @@ section,
 
 #links-section a {
   color: limegreen;
+  text-decoration: none;
+  font-family: "Roboto Condensed", sans-serif;
 }
 
 /* при наведении меняется стиль */
@@ -76,17 +78,27 @@ button {
   margin-right: 6px;
   margin: 10px 50px 80px 60 px;  */
   padding: 5px 10px;
-  opacity: 0.5;
+  opacity: 0.9;
 }
 
 /* кнопка при наведении */
 button:hover {
   background-color: rgb(8, 8, 96);
-  cursor: pointer;
+  cursor: pointer; /* тип курсора*/
+  color: lightgray; /* */
+  opacity: 1; /* прозрачность*/
+  text-decoration: underline; /* при наведении нижнее подчеркиввание */
+  /* text-decoration: wavy;   */
+  text-transform: uppercase; /* регистр*/
 }
 
 /* кнопка при нажатии */
 button:active {
   background-color: rgb(4, 4, 45);
-  cursor: pointer;
+  letter-spacing: 1px; /* интенсивность между буквами*/
+  font-weight: bold; /* жирность*/
+}
+
+#tags {
+  line-height: 1.2; /* высота строки*/
 }
